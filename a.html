@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+// Problem 1: Reverse a String
+var str1 = "hello";
+var reversed = str1.split("").reverse().join("");
+document.write("Reversed String: " + reversed + "<br><br>");
+
+
+// Problem 2: Count Vowels in a String
+var str2 = "programming";
+var vowels = "aeiouAEIOU";
+var count = 0;
+for (var i = 0; i < str2.length; i++) {
+  if (vowels.indexOf(str2[i]) !== -1) {
+    count++;
+  }
+}
+document.write("Vowel Count: " + count + "<br><br>");
+
+
+// Problem 3: Check for Palindrome
+var str3 = "madam";
+var reversed3 = str3.split("").reverse().join("");
+if (str3 === reversed3) {
+  document.write(str3 + " is Palindrome<br><br>");
+} else {
+  document.write(str3 + " is Not Palindrome<br><br>");
+}
+
+
+// Problem 4: Find the Maximum Number
+var arr4 = [5, 1, 9, 3];
+var max = arr4[0];
+for (var i = 1; i < arr4.length; i++) {
+  if (arr4[i] > max) {
+    max = arr4[i];
+  }
+}
+document.write("Maximum Number: " + max + "<br><br>");
+
+
+// Problem 5: Remove Duplicates from an Array
+var arr5 = [1, 2, 2, 3, 4, 4];
+var uniqueArr = [];
+for (var i = 0; i < arr5.length; i++) {
+  if (uniqueArr.indexOf(arr5[i]) === -1) {
+    uniqueArr.push(arr5[i]);
+  }
+}
+document.write("Unique Array: " + uniqueArr.join(", ") + "<br><br>");
+
+
+// Problem 6: Sum of All Numbers in an Array
+var arr6 = [1, 2, 3, 4];
+var sum = 0;
+for (var i = 0; i < arr6.length; i++) {
+  sum = sum + arr6[i];
+}
+document.write("Sum of Array: " + sum + "<br><br>");
+
+
+// Problem 7: Find Even Numbers in an Array
+var arr7 = [1, 2, 3, 4, 5, 6];
+var evens = [];
+for (var i = 0; i < arr7.length; i++) {
+  if (arr7[i] % 2 === 0) {
+    evens.push(arr7[i]);
+  }
+}
+document.write("Even Numbers: " + evens.join(", ") + "<br><br>");
+
+
+// Problem 8: Capitalize First Letter of Each Word
+var str8 = "hello world";
+var words = str8.split(" ");
+for (var i = 0; i < words.length; i++) {
+  words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+}
+document.write("Capitalized: " + words.join(" ") + "<br><br>");
+
+
+// Problem 9: Find the Factorial of a Number
+var num9 = 5;
+var fact = 1;
+for (var i = 1; i <= num9; i++) {
+  fact = fact * i;
+}
+document.write("Factorial of " + num9 + ": " + fact + "<br><br>");
+
+
+// Problem 10: PingPong Challenge
+for (var a = 1; a <= 20; a++) {
+  if (a % 3 == 0 && a % 5 == 0) {
+    document.write("PingPong<br>");
+  } else if (a % 3 == 0) {
+    document.write("Ping<br>");
+  } else if (a % 5 == 0) {
+    document.write("Pong<br>");
+  } else {
+    document.write(a + "<br>");
+  }
+}
+    </script>
+</body>
+</html>
